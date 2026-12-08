@@ -70,7 +70,7 @@ for (const [file, html] of source) {
 const topicHtml = source.get(resolve(root,'topics/index.html')) || '';
 const homepage = source.get(resolve(root,'index.html')) || '';
 const brandPage = source.get(resolve(root,'brands/index.html')) || '';
-check(providers.map(p=>p.id).join(',')==='yuntu,shunyun,guangnianti,jilianyun,bianjieyun,edge-nodes,kunpeng' && providers[2].id==='guangnianti' && providers[2].featured,'推荐区必须按指定顺序展示且光年梯排第三并保持主推标记');
+check(providers.map(p=>p.id).join(',')==='yuntu,shunyun,guangnianti,jilianyun,bianjieyun,edge-nodes,kunpeng' && providers[0].featured && providers[1].featured && !providers[2].featured,'推荐区必须按指定顺序展示且仅云图和瞬云为主推');
 for(const provider of providers) {
   const review = source.get(resolve(root,`articles/${provider.article}/index.html`)) || '';
   for(const [label,page] of [['首页',homepage],['品牌页',brandPage],['测评页',review]]) {

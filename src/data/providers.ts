@@ -1,16 +1,16 @@
 const providerCatalog = [
   {
     id:'guangnianti', name:'光年梯机场', initial:'光', price:'15', traffic:'120 GB / 月', trafficGb:120,
-    lines:'IEPL 专线', tags:['本站主推','15 元月付','IEPL 专线'], featured:true,
+    lines:'IEPL 专线', tags:['15 元月付','IEPL 专线'], featured:false,
     coupon:'GNT80', article:'guangnianti-review',
     entry:'https://Rumors.gntaff.com/#/?code=Mclks3w5',
-    summary:'15元月付、120G月流量、IEPL专线。相比极连云和瞬云的18元100G套餐，月费少3元、流量多20G，兼顾月付门槛与流量余量，是本站主推选择。',
+    summary:'15元月付、120G月流量、IEPL专线。相比18元100G套餐每月少3元、多20G流量，适合优先考虑较低月付和充足额度的用户。',
     advantages:['15元月付，比18元套餐每月少3元','120G月流量，比100G套餐多20G','IEPL专线，套餐额度折算约0.125元/GB'],
     focus:'优先兼顾专线、月付成本与流量余量'
   },
   {
     id:'yuntu', name:'云图机场', initial:'云', price:'20', traffic:'150 GB / 月', trafficGb:150,
-    lines:'IEPL 专线', tags:['IEPL 专线','150G 流量'], featured:false,
+    lines:'IEPL 专线', tags:['本站主推','IEPL 专线','150G 流量'], featured:true,
     coupon:'yt88', article:'yuntu-review',
     entry:'https://super.ytjcok.org/#/register?code=COsTypDq',
     summary:'20元月付、150G月流量、IEPL专线。比光年梯多5元、多30G额度，适合120G不够、希望在20元预算内增加流量的用户。',
@@ -28,7 +28,7 @@ const providerCatalog = [
   },
   {
     id:'shunyun', name:'瞬云机场', initial:'瞬', price:'18', traffic:'100 GB / 月', trafficGb:100,
-    lines:'IPLC 专线', tags:['IPLC 专线','18 元月付'], featured:false,
+    lines:'IPLC 专线', tags:['本站主推','IPLC 专线','18 元月付'], featured:true,
     coupon:'20OFF', article:'shunyun-review',
     entry:'https://ddd.jichang.best/#/register?code=SWAVvMOV',
     summary:'18元月付、100G流量，主打IPLC专线。适合在相近预算下比较IPLC方案的用户，优惠码20OFF，具体折扣与适用条件以结算页为准。',

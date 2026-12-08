@@ -56,7 +56,7 @@ keywords: ["极连云", "极连云测评", "极连云入口", "极连云价格",
 
 ## 与已有套餐如何比较
 
-本站主推的[光年梯](/articles/guangnianti-review/)当前为15元120G IEPL，[云图](/articles/yuntu-review/)为20元150G IEPL，[瞬云](/articles/shunyun-review/)为18元100G IPLC。极连云与瞬云同价同额度，但不能据此推断线路或性能相同；这些是资料对比，未完成同条件测速。
+本站主推的[云图](/articles/yuntu-review/)为20元150G IEPL，[瞬云](/articles/shunyun-review/)为18元100G IPLC；[光年梯](/articles/guangnianti-review/)为15元120G IEPL。极连云与瞬云同价同额度，但不能据此推断线路或性能相同；这些是资料对比，未完成同条件测速。
 
 极连云的价格与流量已明确，接下来应对照倍率、设备数和真实任务。如果折后成本接近其他候选，就进一步比较自己的客户端与支持体验。可以同时查看[边缘节点测评](/articles/edge-nodes-review/)，按已知套餐作比较，不把不同品牌混为一谈。
 

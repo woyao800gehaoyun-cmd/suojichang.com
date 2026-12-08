@@ -11,5 +11,5 @@ const yearly = 'billing' in p && p.billing==='year';
   <p>{p.summary}</p>
   {p.featured && <ul class="provider-highlights">{p.advantages.map(text=><li>{text}</li>)}</ul>}
   <dl class="provider-facts"><div><dt>月流量</dt><dd>{p.traffic}</dd></div><div><dt>线路类型</dt><dd>{p.lines}</dd></div><div><dt>优惠码</dt><dd>{p.coupon ? <code>{p.coupon}</code> : providerCoupon(p)}</dd></div></dl>
-  <div class="provider-actions"><a class="provider-visit" href={p.entry} target="_blank" rel="sponsored noopener noreferrer">{p.featured?'前往光年梯':'前往注册'} ↗</a><a href={`/articles/${p.article}/`}>阅读测评 →</a></div>
+  <div class="provider-actions"><a class="provider-visit" href={p.entry} target="_blank" rel="sponsored noopener noreferrer">{p.featured?'前往官方页面':'前往注册'} ↗</a><a href={`/articles/${p.article}/`}>阅读测评 →</a></div>
 </article>

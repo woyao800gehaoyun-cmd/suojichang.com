@@ -1,5 +1,5 @@
 ---
-title: "光年梯机场测评：15元120G IEPL专线，本站主推与优惠码GNT80"
+title: "光年梯机场测评：15元120G IEPL专线与优惠码GNT80"
 description: "光年梯机场套餐测评：15元月付、120G流量、IEPL专线，优惠码GNT80。对比18元100G套餐，讲清多20G的优势、适用人群与购买前检查项。"
 category: "选购指南"
 published: 2026-11-02
@@ -61,7 +61,7 @@ keywords: ["光年梯机场", "光年梯测评", "光年梯优惠码", "GNT80", 
 
 | 服务与详细测评 | 价格与付款周期 | 月流量 | 线路 | 优惠码 |
 | --- | --- | --- | --- | --- |
-| [光年梯机场（本站主推）](/articles/guangnianti-review/) | ¥15/月 | 120 GB / 月 | IEPL 专线 | GNT80 |
+| [光年梯机场](/articles/guangnianti-review/) | ¥15/月 | 120 GB / 月 | IEPL 专线 | GNT80 |
 | [云图机场](/articles/yuntu-review/) | ¥20/月 | 150 GB / 月 | IEPL 专线 | yt88 |
 | [极连云机场](/articles/jilianyun-review/) | ¥18/月 | 100 GB / 月 | 待核实 | JLY888 |
 | [瞬云机场](/articles/shunyun-review/) | ¥18/月 | 100 GB / 月 | IPLC 专线 | 20OFF |
