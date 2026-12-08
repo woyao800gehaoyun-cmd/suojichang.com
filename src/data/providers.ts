@@ -1,4 +1,4 @@
-export const providers = [
+const providerCatalog = [
   {
     id:'guangnianti', name:'光年梯机场', initial:'光', price:'15', traffic:'120 GB / 月', trafficGb:120,
     lines:'IEPL 专线', tags:['本站主推','15 元月付','IEPL 专线'], featured:true,
@@ -63,6 +63,9 @@ export const providers = [
     focus:'优先控制月付成本的轻度用户'
   }
 ] as const;
+
+const providerOrder = ['yuntu','shunyun','guangnianti','jilianyun','bianjieyun','edge-nodes','kunpeng'] as const;
+export const providers = providerOrder.map(id => providerCatalog.find(provider => provider.id === id)!);
 
 export const providerUpdatedDate = '2026-11-04';
 export const providerDisclosure = '套餐资料更新于2026-11-04，由站点运营者提供；边界云以所提供云帆套餐截图为依据，189元为年付总价，15.75元为折合月价。实际销售、倍率与优惠条件以结算页为准。极连云和边缘节点的线路类型仍待核实。外部注册链接含推广参数，本站可能获得推广收益；测评未提供独立测速或解锁成绩。';
